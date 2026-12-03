@@ -181,6 +181,15 @@
  ]
 }
 </script>
+<style id="mbar-css">
+.mbar{display:none}
+@media (max-width:760px){
+.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#111;border-top:1px solid #333;padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px));gap:8px}
+.mbar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:46px;padding:0 8px!important;border-radius:6px;font:700 1rem "Hanken Grotesk",system-ui,sans-serif!important;text-transform:none!important;letter-spacing:0!important;white-space:nowrap;text-decoration:none!important;color:#fff!important;border:1px solid #555;background:transparent}
+.mbar a.mbar-primary{background:#C8102E;border-color:#C8102E}
+body{padding-bottom:72px}
+}
+</style>
 </head>
 <body>
 <header class="site-head">
@@ -218,7 +227,7 @@
       <div><h2>Let's talk about <em>your property goals.</em></h2><p>Tell us what you are buying, selling or leasing, and we will connect you with the right advisor.</p></div>
       <div class="actions">
         <a class="btn btn-white" href="mailto:kwmcommercialtx@gmail.com?subject=Inquiry%20for%20KW%20Commercial%20Texas">Send us a message</a>
-        <a class="btn btn-light" href="tel:+1-713-470-2100">Call 713.470.2100</a>
+        <a class="btn btn-light" href="tel:+1-713-470-2100">Call</a>
       </div>
     </div>
   </section>
@@ -243,5 +252,6 @@
     </div>
   </div>
 </footer>
+<nav class="mbar" aria-label="Contact KW Commercial Texas"><a href="tel:+1-713-470-2100">Call</a><a class="mbar-primary" href="mailto:kwmcommercialtx@gmail.com?subject=Inquiry%20for%20KW%20Commercial%20Texas">Email us</a></nav>
 </body>
 </html>
