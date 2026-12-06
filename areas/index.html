@@ -210,6 +210,26 @@ body{padding-bottom:72px}
   </div></div></section>
   <section class="band"><div class="wrap"><div class="cards"><a class="card" href="katy-commercial-real-estate.html"><span class="kind">Houston area</span><h3>Katy</h3><p>Office, retail, medical, industrial and land along I-10 and the Grand Parkway.</p></a><a class="card" href="energy-corridor-commercial-real-estate.html"><span class="kind">Houston area</span><h3>The Energy Corridor</h3><p>Office, retail and medical space along I-10 in west Houston.</p></a><a class="card" href="downtown-houston-office-space.html"><span class="kind">Houston area</span><h3>Downtown Houston</h3><p>Office towers, retail and investment property in the central business district.</p></a><a class="card" href="sugar-land-commercial-real-estate.html"><span class="kind">Houston area</span><h3>Sugar Land</h3><p>Office, medical, retail and land in Sugar Land and Fort Bend County.</p></a><a class="card" href="the-woodlands-commercial-real-estate.html"><span class="kind">Houston area</span><h3>The Woodlands</h3><p>Office, medical and retail space in The Woodlands along I-45 north.</p></a><a class="card" href="cypress-commercial-real-estate.html"><span class="kind">Houston area</span><h3>Cypress</h3><p>Retail, medical, industrial and land along US 290 and the Grand Parkway.</p></a></div>
     <p style="margin-top:32px"><a href="../property-types/index.html">Browse by property type →</a></p></div></section>
+    <section class="band" id="lead"><div class="wrap lead-box">
+    <div class="lead-copy"><span class="eyebrow">Free, no obligation</span><h2>Tell us what <em>you need.</em></h2>
+      <p>Tell us a little about your property or what you are looking for. A KW Commercial Texas advisor will reply within one business day.</p>
+      <ul><li>A current market report for your property type and area</li><li>A broker opinion of value if you own property</li><li>Options for space or investments that fit your goals</li></ul></div>
+    <form id="lead-form" action="https://formspree.io/f/maejypvq" method="POST">
+      <input type="hidden" name="_subject" value="New lead from kwcommercialtexas.com">
+      <input type="hidden" name="page" value="">
+      <label class="hp" aria-hidden="true">Leave blank<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label>
+      <label>Name<input type="text" name="name" autocomplete="name" required></label>
+      <label>Email<input type="email" name="email" autocomplete="email" required></label>
+      <label>Phone<input type="tel" name="phone" autocomplete="tel"></label>
+      <label>I want to<select name="intent" required><option value="valuation">Find out what my property is worth</option><option value="sell">Sell my property</option><option value="lease-out">Lease out my property</option><option value="buy">Buy or invest in property</option><option value="lease-space">Find space to lease</option><option value="report" selected>Get a free market report</option><option value="other">Something else</option></select></label>
+      <label>Property type<select name="property_type"><option value="">Choose one</option><option>Retail</option><option>Office</option><option>Industrial</option><option>Multifamily</option><option>Land and development</option><option>Medical</option><option>Hospitality</option><option>Church or worship</option><option>Gas station or c-store</option><option>Self-storage</option><option>Restaurant</option><option>Car wash or auto</option><option>Childcare or school</option><option>Business sale</option><option>Other</option></select></label>
+      <label>Area or address<input type="text" name="area" placeholder="e.g. Katy, Energy Corridor, 77057"></label>
+      <label class="full">Anything else we should know?<textarea name="message"></textarea></label>
+      <button class="btn btn-red" type="submit">Send</button>
+      <span class="lead-note full">We use this only to respond to your request. Prefer to talk? Call <a href="tel:+1-713-470-2100">713.470.2100</a>.</span>
+      <p id="lead-msg" role="status"></p>
+    </form>
+  </div></section>
   <section class="band paper" id="faq">
     <div class="wrap ">
       
@@ -227,7 +247,7 @@ body{padding-bottom:72px}
     <div class="wrap">
       <div><h2>Let's talk about <em>your property goals.</em></h2><p>Tell us what you are buying, selling or leasing, and we will connect you with the right advisor.</p></div>
       <div class="actions">
-        <a class="btn btn-white" href="mailto:kwmcommercialtx@gmail.com?subject=Inquiry%20for%20KW%20Commercial%20Texas">Send us a message</a>
+        <a class="btn btn-white" href="#lead">Send us a message</a>
         <a class="btn btn-light" href="tel:+1-713-470-2100">Call</a>
       </div>
     </div>
@@ -253,6 +273,7 @@ body{padding-bottom:72px}
     </div>
   </div>
 </footer>
-<nav class="mbar" aria-label="Contact KW Commercial Texas"><a href="tel:+1-713-470-2100">Call</a><a class="mbar-primary" href="mailto:kwmcommercialtx@gmail.com?subject=Inquiry%20for%20KW%20Commercial%20Texas">Email us</a></nav>
+<nav class="mbar" aria-label="Contact KW Commercial Texas"><a href="tel:+1-713-470-2100">Call</a><a class="mbar-primary" href="#lead">Message us</a></nav>
+<script src="../assets/lead.js" defer></script>
 </body>
 </html>

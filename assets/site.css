@@ -516,3 +516,20 @@ table.mkt tbody th a{font-weight:600}
   @media (max-width: 1100px) { .agent-grid, .agent-grid.leaders { grid-template-columns: repeat(3, 1fr); } .lang-row { grid-template-columns: 1fr 1fr; } }
   @media (max-width: 960px) { .profile, .two-col { grid-template-columns: 1fr; gap: 36px; } .avatar.lg { width: 160px; height: 160px; font-size: 3rem; } }
   @media (max-width: 600px) { .agent-grid, .agent-grid.leaders { grid-template-columns: 1fr 1fr; gap: 12px; } .agent-card { padding: 0 0 16px; } .agent-card h3 { font-size: 1.15rem; } .agent-card h3, .agent-card .role, .agent-card .tags { padding: 0 14px; } .agent-card .avatar { font-size: 2.4rem; } .lang-row { grid-template-columns: 1fr; } .embed { height: 760px; } }
+
+  /* Lead form */
+  .lead-box { display: grid; grid-template-columns: 1fr 1.3fr; gap: 40px; align-items: start; }
+  .lead-box .lead-copy p { color: var(--muted); margin-top: 14px; }
+  .lead-box .lead-copy ul { margin: 16px 0 0; padding-left: 20px; color: var(--ink); }
+  #lead-form { background: var(--white); border: 1px solid var(--line); border-radius: 10px; padding: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  #lead-form label { display: flex; flex-direction: column; gap: 6px; font-size: 0.85rem; font-weight: 600; color: var(--ink); }
+  #lead-form .full { grid-column: 1 / -1; }
+  #lead-form input, #lead-form select, #lead-form textarea { font: 400 1rem var(--sans); padding: 11px 12px; border: 1px solid var(--line); border-radius: 6px; background: #fff; color: var(--ink); width: 100%; }
+  #lead-form textarea { min-height: 90px; resize: vertical; }
+  #lead-form input:focus, #lead-form select:focus, #lead-form textarea:focus { outline: 2px solid var(--red); outline-offset: 1px; }
+  #lead-form button { justify-self: start; }
+  #lead-form .lead-note { font-size: 0.8rem; color: var(--muted); font-weight: 400; }
+  #lead-form .hp { position: absolute; left: -5000px; }
+  #lead-msg { grid-column: 1 / -1; color: var(--red-dark); font-size: 0.9rem; }
+  .lead-thanks { grid-column: 1 / -1; margin: 0; font-size: 1.05rem; }
+  @media (max-width: 760px) { .lead-box { grid-template-columns: 1fr; gap: 20px; } #lead-form { grid-template-columns: 1fr; padding: 18px; } }

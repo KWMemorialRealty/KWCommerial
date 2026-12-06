@@ -150,7 +150,7 @@
      "name": "How do I request a market report?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Email kwmcommercialtx@gmail.com with the property type and area you are interested in, and one of our commercial professionals will prepare a current market report for you."
+      "text": "Use the form on this page and tell us the property type and area, or email kwmcommercialtx@gmail.com. One of our commercial professionals will prepare a current market report for you."
      }
     },
     {
@@ -218,11 +218,31 @@ body{padding-bottom:72px}
       <p>Looking for a specific advisor? <a href="/team/">See our agent roster</a> for direct phone numbers and email.</p>
       <h2>Request a market report</h2>
       <p>Tell us the property type and area, and one of our commercial professionals will prepare a current market report for you.</p>
-      <p><a class="btn btn-red" href="mailto:kwmcommercialtx@gmail.com?subject=Market%20report%20request&body=Property%20type%3A%0AArea%20or%20address%3A%0A">Request a market report</a></p>
+      <p><a class="btn btn-red" href="#lead" data-intent="report">Request a market report</a></p>
       <h2>Are you a real estate agent?</h2>
       <p>For a confidential conversation about joining KW Commercial Texas, email Michael Bossart, our broker, directly, or read about <a href="careers/index.html">careers at KW Commercial Texas</a>.</p>
       <p><a class="btn btn-outline" href="mailto:michaelb@kw.com?subject=Confidential%20conversation%20with%20KW%20Commercial%20Texas">Email Michael confidentially</a></p>
     </div>
+  </div></section>
+    <section class="band" id="lead"><div class="wrap lead-box">
+    <div class="lead-copy"><span class="eyebrow">Free, no obligation</span><h2>Tell us what <em>you need.</em></h2>
+      <p>Tell us a little about your property or what you are looking for. A KW Commercial Texas advisor will reply within one business day.</p>
+      <ul><li>A current market report for your property type and area</li><li>A broker opinion of value if you own property</li><li>Options for space or investments that fit your goals</li></ul></div>
+    <form id="lead-form" action="https://formspree.io/f/maejypvq" method="POST">
+      <input type="hidden" name="_subject" value="New lead from kwcommercialtexas.com">
+      <input type="hidden" name="page" value="">
+      <label class="hp" aria-hidden="true">Leave blank<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label>
+      <label>Name<input type="text" name="name" autocomplete="name" required></label>
+      <label>Email<input type="email" name="email" autocomplete="email" required></label>
+      <label>Phone<input type="tel" name="phone" autocomplete="tel"></label>
+      <label>I want to<select name="intent" required><option value="valuation">Find out what my property is worth</option><option value="sell">Sell my property</option><option value="lease-out">Lease out my property</option><option value="buy">Buy or invest in property</option><option value="lease-space">Find space to lease</option><option value="report" selected>Get a free market report</option><option value="other">Something else</option></select></label>
+      <label>Property type<select name="property_type"><option value="">Choose one</option><option>Retail</option><option>Office</option><option>Industrial</option><option>Multifamily</option><option>Land and development</option><option>Medical</option><option>Hospitality</option><option>Church or worship</option><option>Gas station or c-store</option><option>Self-storage</option><option>Restaurant</option><option>Car wash or auto</option><option>Childcare or school</option><option>Business sale</option><option>Other</option></select></label>
+      <label>Area or address<input type="text" name="area" placeholder="e.g. Katy, Energy Corridor, 77057"></label>
+      <label class="full">Anything else we should know?<textarea name="message"></textarea></label>
+      <button class="btn btn-red" type="submit">Send</button>
+      <span class="lead-note full">We use this only to respond to your request. Prefer to talk? Call <a href="tel:+1-713-470-2100">713.470.2100</a>.</span>
+      <p id="lead-msg" role="status"></p>
+    </form>
   </div></section>
   <section class="band" id="broker" style="padding-top:0"><div class="wrap"><div class="broker-strip"><a class="bs-photo" href="agents/michael-bossart.html"><img src="img/michael-bossart.jpg" alt="Michael Bossart"></a><div><span class="eyebrow">Broker of Record</span><h3><a href="agents/michael-bossart.html">Michael Bossart</a></h3><p>Michael Bossart is the broker of record for KW Commercial Texas and KW Memorial. Our agents work under his license and the standards he sets. With more than 30 years in real estate, title and financial services, he was named 2019 Managing Broker of the Year by Houston Agent Magazine.</p></div></div></div></section>
   <section class="band paper" id="faq">
@@ -231,7 +251,7 @@ body{padding-bottom:72px}
       <div>
         <span class="eyebrow">Questions</span>
         <h2 style="margin-bottom:28px">Common <em>questions.</em></h2>
-        <details><summary>How do I request a market report?</summary><p>Email kwmcommercialtx@gmail.com with the property type and area you are interested in, and one of our commercial professionals will prepare a current market report for you.</p></details>
+        <details><summary>How do I request a market report?</summary><p>Use the form on this page and tell us the property type and area, or email kwmcommercialtx@gmail.com. One of our commercial professionals will prepare a current market report for you.</p></details>
         <details><summary>How do I contact KW Commercial Texas?</summary><p>Call 713.470.2100, email kwmcommercialtx@gmail.com, or visit 1220 Augusta Drive, Suite 300, Houston, TX 77057. Office hours are Monday to Friday, 8:30 am to 5:30 pm.</p></details>
         <details><summary>Can I contact an agent directly?</summary><p>Yes. Our <a href="/team/">agent roster</a> lists a direct phone number and email for each agent.</p></details>
         <details><summary>Is KW Commercial Texas part of Keller Williams?</summary><p>Yes. KW Commercial Texas is the commercial division of KW Memorial, a Keller Williams market center in Houston, and part of KW Commercial, Keller Williams' commercial real estate brand.</p></details>
@@ -242,7 +262,7 @@ body{padding-bottom:72px}
     <div class="wrap">
       <div><h2>Let's talk about <em>your property goals.</em></h2><p>Tell us what you are buying, selling or leasing, and we will connect you with the right advisor.</p></div>
       <div class="actions">
-        <a class="btn btn-white" href="mailto:kwmcommercialtx@gmail.com?subject=Inquiry%20for%20KW%20Commercial%20Texas">Send us a message</a>
+        <a class="btn btn-white" href="#lead">Send us a message</a>
         <a class="btn btn-light" href="tel:+1-713-470-2100">Call</a>
       </div>
     </div>
@@ -268,6 +288,7 @@ body{padding-bottom:72px}
     </div>
   </div>
 </footer>
-<nav class="mbar" aria-label="Contact KW Commercial Texas"><a href="tel:+1-713-470-2100">Call</a><a class="mbar-primary" href="mailto:kwmcommercialtx@gmail.com?subject=Inquiry%20for%20KW%20Commercial%20Texas">Email us</a></nav>
+<nav class="mbar" aria-label="Contact KW Commercial Texas"><a href="tel:+1-713-470-2100">Call</a><a class="mbar-primary" href="#lead">Message us</a></nav>
+<script src="assets/lead.js" defer></script>
 </body>
 </html>
