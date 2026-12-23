@@ -487,8 +487,9 @@ table.mkt tbody th a{font-weight:600}
   .avatar.lg img { object-position: center 20%; }
   .agent-card { padding: 0 0 24px; overflow: hidden; }
   .agent-card .avatar { width: 100%; height: auto; aspect-ratio: 1 / 1; border-radius: 0; font-size: 3.4rem; }
-  .agent-card .avatar img { object-position: center 20%; transition: transform .3s; }
-  .agent-card:hover .avatar img { transform: scale(1.03); }
+  .agent-card .avatar img { object-position: center 20%; filter: grayscale(1); transition: transform .3s, filter .35s; }
+  .agent-card:hover .avatar img { transform: scale(1.03); filter: grayscale(0); }
+  .agent-card .avatar .ini { display: flex; width: 100%; height: 100%; align-items: center; justify-content: center; color: var(--white); }
   .agent-card h3, .agent-card .role, .agent-card .tags { padding: 0 22px; }
   .agent-card h3 { font: 400 1.35rem/1.2 var(--serif); margin-top: 16px; }
   .agent-card .role { display: block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--red); margin-top: 6px; }
