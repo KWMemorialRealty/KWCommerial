@@ -245,7 +245,7 @@
   .menu-link { display: none; color: var(--white); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; text-decoration: none; border: 1px solid rgba(255,255,255,.4); padding: 8px 12px; }
   nav a[aria-current="page"] { opacity: 1; border-bottom: 2px solid var(--red); padding-bottom: 4px; }
   .sitemap { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; padding-bottom: 40px; margin-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,.14); }
-  .sitemap h4 { margin: 0 0 12px; font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: #FF4D63; }
+  .sitemap h4, .sitemap h2.fh { margin: 0 0 12px; font-family: var(--sans); font-weight: 700; line-height: 1.6; font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: #FF4D63; }
   .sitemap ul { list-style: none; margin: 0; padding: 0; }
   .sitemap li { margin-bottom: 8px; font-size: 0.92rem; }
   .sitemap a { color: #E2E2E2; text-decoration: none; }
@@ -302,7 +302,7 @@
   footer .foot-logo { background: transparent; padding: 0; }
   footer .wrap.map { background: var(--navy); box-shadow: 0 0 0 100vmax var(--navy); clip-path: inset(0 -100vmax); padding-top: 56px; padding-bottom: 48px; margin-bottom: 48px; }
   footer .sitemap { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
-  footer .sitemap h4 { color: #FF4D63; }
+  footer .sitemap h4, footer .sitemap h2.fh { color: #FF4D63; }
   footer .sitemap a { color: #E2E2E2; }
   footer .sitemap a:hover { color: var(--white); }
   .foot-tagline { font: italic 1.25rem/1.3 var(--serif); color: var(--red); margin: -6px 0 18px; }
@@ -535,3 +535,8 @@ table.mkt tbody th a{font-weight:600}
   .lead-thanks { grid-column: 1 / -1; margin: 0; font-size: 1.05rem; }
   @media (max-width: 760px) { .lead-box { grid-template-columns: 1fr; gap: 20px; } #lead-form { grid-template-columns: 1fr; padding: 18px; } }
   .lead-box .lead-copy .lead-proof { color: var(--ink); font-size: 0.95rem; border-left: 3px solid var(--red); padding-left: 12px; }
+
+  .skip-link { position: absolute; left: 12px; top: -60px; z-index: 100; background: var(--red); color: var(--white); padding: 10px 16px; font-weight: 700; text-decoration: none; }
+  .skip-link:focus { top: 12px; }
+  main:focus { outline: none; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
