@@ -1,0 +1,284 @@
+{
+  "agents": [
+    {
+      "name": "Melanne Carpenter",
+      "role": "Managing Director",
+      "photo": "/img/agents/melanne-carpenter.jpg",
+      "phone": "832.720.5626",
+      "email": "melanne@kwcommercial.com",
+      "bio": ""
+    },
+    {
+      "name": "Sepi Akhavi",
+      "role": "Director",
+      "photo": "/img/agents/sepi-akhavi.jpg",
+      "phone": "832.545.7393",
+      "email": "sepiakhavi@kw.com",
+      "bio": ""
+    },
+    {
+      "name": "Tim Larson",
+      "role": "Director",
+      "photo": "/img/agents/tim-larson.jpg",
+      "phone": "281.508.0800",
+      "email": "tlarson@kw.com",
+      "bio": ""
+    },
+    {
+      "name": "Ash Noorani",
+      "role": "Director",
+      "photo": "/img/agents/ash-noorani.jpg",
+      "phone": "832.455.6486",
+      "email": "Ash@cbanrealestate.com",
+      "bio": ""
+    },
+    {
+      "name": "Michael Stavinoha",
+      "role": "Director",
+      "photo": "/img/agents/michael-stavinoha.jpg",
+      "phone": "979.320.4303",
+      "email": "michaels@shapingrealestate.com",
+      "bio": ""
+    },
+    {
+      "name": "Steve Blair",
+      "role": "",
+      "photo": "/img/agents/steven-blair.jpg",
+      "phone": "713.494.1804",
+      "email": "sgbtxrealestate@gmail.com",
+      "bio": ""
+    },
+    {
+      "name": "Busra Burlukkara",
+      "role": "",
+      "photo": "/img/agents/busra-burlukkara.jpg",
+      "phone": "650.267.9130",
+      "email": "bushra@kw.com",
+      "bio": ""
+    },
+    {
+      "name": "Manuel Chavez",
+      "role": "",
+      "photo": "/img/agents/manuel-chavez.jpg",
+      "phone": "281.662.4546",
+      "email": "manuelchavez@mctxcre.com",
+      "bio": ""
+    },
+    {
+      "name": "Richard Copeland",
+      "role": "",
+      "photo": "/img/agents/richard-copeland.jpg",
+      "phone": "832.928.0306",
+      "email": "rcopeland@kwcommercial.com",
+      "bio": ""
+    },
+    {
+      "name": "Caryn Craig",
+      "role": "",
+      "photo": "/img/agents/caryn-craig.jpg",
+      "phone": "713.398.2839",
+      "email": "caryncraigrealtor@gmail.com",
+      "bio": ""
+    },
+    {
+      "name": "Daisy Guzman",
+      "role": "",
+      "photo": "/img/agents/daisy-guzman.jpg",
+      "phone": "832.560.6227",
+      "email": "daisy.guzman@kw.com",
+      "bio": ""
+    },
+    {
+      "name": "AJ Jandali",
+      "role": "",
+      "photo": "/img/agents/aj-jandali.jpg",
+      "phone": "832.936.5880",
+      "email": "aj.hou.commercial@gmail.com",
+      "bio": ""
+    },
+    {
+      "name": "Chase Kocurek",
+      "role": "",
+      "photo": "/img/agents/chase-kocurek.jpg",
+      "phone": "409.789.7871",
+      "email": "chase@kwcommercial.com",
+      "bio": ""
+    },
+    {
+      "name": "Elizabeth Kyser",
+      "role": "",
+      "photo": "/img/agents/elizabeth-kyser.jpg",
+      "phone": "281.670.1800",
+      "email": "elizabeth.kyser@kw.com",
+      "bio": ""
+    },
+    {
+      "name": "Emanuel Marsis",
+      "role": "",
+      "photo": "",
+      "phone": "832.886.7034",
+      "email": "emanuelmarsis@kw.com",
+      "bio": ""
+    },
+    {
+      "name": "Robert Martinez",
+      "role": "",
+      "photo": "/img/agents/robert-martinez.jpg",
+      "phone": "832.419.0994",
+      "email": "rmkw24@gmail.com",
+      "bio": ""
+    },
+    {
+      "name": "Dawn McEachnie",
+      "role": "",
+      "photo": "/img/agents/dawn-mceachnie.jpg",
+      "phone": "832.628.6865",
+      "email": "dawnmceach@kw.com",
+      "bio": ""
+    },
+    {
+      "name": "Anthony Melos",
+      "role": "",
+      "photo": "/img/agents/anthony-melos.jpg",
+      "phone": "713.449.0913",
+      "email": "acninvestments@gmail.com",
+      "bio": ""
+    },
+    {
+      "name": "Zoe Meshberger",
+      "role": "",
+      "photo": "/img/agents/zoe-meshberger.jpg",
+      "phone": "346.802.5676",
+      "email": "zoemeshberger@gmail.com",
+      "bio": ""
+    },
+    {
+      "name": "Gina Nasife",
+      "role": "",
+      "photo": "/img/agents/gina-nasife.jpg",
+      "phone": "610.405.4490",
+      "email": "Ginanasife@kw.com",
+      "bio": ""
+    },
+    {
+      "name": "Travis Nichols",
+      "role": "",
+      "photo": "/img/agents/travis-nichols.jpg",
+      "phone": "713.899.7993",
+      "email": "travisn@kwcommercial.com",
+      "bio": ""
+    },
+    {
+      "name": "Isa Padron",
+      "role": "",
+      "photo": "/img/agents/isa-padron.jpg",
+      "phone": "832.752.7877",
+      "email": "isapadroncre@gmail.com",
+      "bio": ""
+    },
+    {
+      "name": "Alexandra Pocora",
+      "role": "",
+      "photo": "/img/agents/alexandra-pocora.jpg",
+      "phone": "346.932.5165",
+      "email": "apcommerciallegacy@gmail.com",
+      "bio": ""
+    },
+    {
+      "name": "Shirley Qing",
+      "role": "",
+      "photo": "/img/agents/shirley-qing.jpg",
+      "phone": "832.288.4008",
+      "email": "shirley@qqrealty.com",
+      "bio": ""
+    },
+    {
+      "name": "Angelica Riveros",
+      "role": "",
+      "photo": "/img/agents/angelica-riveros.jpg",
+      "phone": "832.857.8539",
+      "email": "angie@arrealty-team.com",
+      "bio": ""
+    },
+    {
+      "name": "Moosa Shaikh",
+      "role": "",
+      "photo": "",
+      "phone": "832.878.1990",
+      "email": "moosashaikh1121@gmail.com",
+      "bio": ""
+    },
+    {
+      "name": "Roy Sinharoy",
+      "role": "",
+      "photo": "/img/agents/dipankar-sinharoy.jpg",
+      "phone": "832.273.0314",
+      "email": "Dipsinharoy@gmail.com",
+      "bio": ""
+    },
+    {
+      "name": "Patrick Stuckwish",
+      "role": "",
+      "photo": "/img/agents/patrick-stuckwish.jpg",
+      "phone": "832.360.3156",
+      "email": "patrick.stuckwish@kwcommercial.com",
+      "bio": ""
+    },
+    {
+      "name": "Tatyana Vo",
+      "role": "",
+      "photo": "/img/agents/tatyana-vo.jpg",
+      "phone": "281.335.0335",
+      "email": "tatyanatran@kw.com",
+      "bio": ""
+    },
+    {
+      "name": "Andre Vysotskiy",
+      "role": "",
+      "photo": "/img/agents/andre-vysotskiy.jpg",
+      "phone": "832.455.4008",
+      "email": "andre@finetouchliving.com",
+      "bio": ""
+    },
+    {
+      "name": "Erica Whittington",
+      "role": "",
+      "photo": "/img/agents/erica-whittington.jpg",
+      "phone": "832.898.0610",
+      "email": "erica@shapingrealestate.com",
+      "bio": ""
+    },
+    {
+      "name": "Eugene Yim",
+      "role": "",
+      "photo": "/img/agents/eugene-yim.jpg",
+      "phone": "832.459.7873",
+      "email": "eugeneyim@kw.com",
+      "bio": ""
+    },
+    {
+      "name": "Steve Yun",
+      "role": "",
+      "photo": "/img/agents/steve-yun.jpg",
+      "phone": "617.650.8636",
+      "email": "steveyun@kw.com",
+      "bio": ""
+    },
+    {
+      "name": "Jose Zavala",
+      "role": "",
+      "photo": "/img/agents/jose-zavala.jpg",
+      "phone": "713.303.2413",
+      "email": "jlzavala@kw.com",
+      "bio": ""
+    },
+    {
+      "name": "Mei Zhang",
+      "role": "",
+      "photo": "/img/agents/mei-zhang.jpg",
+      "phone": "281.966.8683",
+      "email": "mei.zhang@kw.com",
+      "bio": ""
+    }
+  ]
+}
