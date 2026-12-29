@@ -1,0 +1,35 @@
+media:
+  input: img/agents
+  output: /img/agents
+content:
+  - name: agents
+    label: Agents
+    type: file
+    path: data/agents.json
+    format: json
+    fields:
+      - name: agents
+        label: Agent roster
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.name}'
+        fields:
+          - { name: name, label: Name, type: string, required: true }
+          - { name: role, label: Title, type: string }
+          - { name: photo, label: Headshot, type: image }
+          - { name: phone, label: Phone, type: string }
+          - { name: email, label: Email, type: string }
+          - { name: bio, label: Bio, type: text }
+  - name: office
+    label: Office Information
+    type: file
+    path: data/office.json
+    format: json
+    fields:
+      - { name: street, label: Street address and suite, type: string, required: true }
+      - { name: locality, label: 'City, state and ZIP', type: string, required: true }
+      - { name: phone, label: Phone, type: string, required: true }
+      - { name: email, label: Email, type: string, required: true }
+      - { name: hours, label: Office hours, type: string, required: true }
