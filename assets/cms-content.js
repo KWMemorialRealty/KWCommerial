@@ -1,9 +1,10 @@
 (() => {
   const siteRoot = new URL("../", document.currentScript.src);
 
-  async function readData(file) {
+  async function readData(file, signal) {
     const response = await fetch(new URL("data/" + file + ".json", siteRoot), {
       cache: "no-cache",
+      signal,
     });
     if (!response.ok) throw new Error("Could not load " + file);
     return response.json();
@@ -103,12 +104,13 @@
 
   const roster = document.querySelector("[data-agent-roster]");
   if (roster) {
-    readData("agents").then(({ agents }) => {
+    readData("agents", AbortSignal.timeout(8000)).then(({ agents }) => {
       if (!Array.isArray(agents) || agents.some(agent => typeof agent?.name !== "string" || !agent.name.trim())) {
         throw new Error("Agent roster contains an invalid record");
       }
       roster.replaceChildren(...agents.map(agentCard));
-    }).catch(error => console.warn("Using the static agent roster.", error));
+    }).catch(error => console.warn("Using the static agent roster.", error))
+      .finally(() => document.documentElement.classList.remove("agent-roster-loading"));
   }
   readData("office").then(applyOffice).catch(error => console.warn("Using static office details.", error));
 })();

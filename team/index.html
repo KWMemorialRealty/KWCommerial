@@ -194,6 +194,8 @@
 body{padding-bottom:72px}
 }
 </style>
+<style>.agent-roster-loading [data-agent-roster] { visibility: hidden; }</style>
+<script>document.documentElement.classList.add("agent-roster-loading");</script>
 </head>
 <body><a class="skip-link" href="#main">Skip to content</a>
 <header class="site-head">
@@ -216,7 +218,7 @@ body{padding-bottom:72px}
       <div class="section-head"><div><span class="eyebrow">Agent roster</span><h2>Commercial <em>professionals.</em></h2></div>
       <p>Our directors and agents work across commercial property types. Call or email any of them directly, or call <span data-office="phone">713.470.2100</span> and we will connect you with the right professional.</p></div>
       <div class="agent-grid" data-agent-roster>
-<div class="agent-card"><div class="avatar"><img src="../img/agents/melanne-carpenter.jpg" alt="Melanne Carpenter" loading="lazy"></div><h3>Melanne Carpenter</h3><span class="role">Managing Director</span><p class="ac-contact"><a href="tel:8327205626">832.720.5626</a><a href="mailto:melanne@kwcommercial.com">melanne@kwcommercial.com</a></p></div>
+<div class="agent-card"><div class="avatar"><img src="/img/agents/Professional%20headshot%20on%20a%20warm%20textured%20backdrop.png" alt="Melanne Carpenter" loading="lazy"></div><h3>Melanne Carpenter</h3><span class="role">Managing Director</span><p class="ac-contact"><a href="tel:8327205626">832.720.5626</a><a href="mailto:melanne@kwcommercial.com">melanne@kwcommercial.com</a></p></div>
 <div class="agent-card"><div class="avatar"><img src="../img/agents/sepi-akhavi.jpg" alt="Sepi Akhavi" loading="lazy"></div><h3>Sepi Akhavi</h3><span class="role">Director</span><p class="ac-contact"><a href="tel:8325457393">832.545.7393</a><a href="mailto:sepiakhavi@kw.com">sepiakhavi@kw.com</a></p></div>
 <div class="agent-card"><div class="avatar"><img src="../img/agents/tim-larson.jpg" alt="Tim Larson" loading="lazy"></div><h3>Tim Larson</h3><span class="role">Director</span><p class="ac-contact"><a href="tel:2815080800">281.508.0800</a><a href="mailto:tlarson@kw.com">tlarson@kw.com</a></p></div>
 <div class="agent-card"><div class="avatar"><img src="../img/agents/ash-noorani.jpg" alt="Ash Noorani" loading="lazy"></div><h3>Ash Noorani</h3><span class="role">Director</span><p class="ac-contact"><a href="tel:8324556486">832.455.6486</a><a href="mailto:Ash@cbanrealestate.com">Ash@cbanrealestate.com</a></p></div>
@@ -325,6 +327,6 @@ body{padding-bottom:72px}
 </footer>
 <nav class="mbar" aria-label="Contact KW Commercial Texas"><a data-office-link="phone" href="tel:+1-713-470-2100">Call</a><a class="mbar-primary" href="#lead">Message us</a></nav>
 <script src="../assets/lead.js" defer></script>
-<script src="/assets/cms-content.js" defer></script>
+<script src="/assets/cms-content.js?v=2" defer onerror="document.documentElement.classList.remove('agent-roster-loading')"></script>
 </body>
 </html>
