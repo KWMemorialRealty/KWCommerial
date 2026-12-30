@@ -194,6 +194,8 @@
 body{padding-bottom:72px}
 }
 </style>
+<style>.agent-roster-loading [data-agent-roster] { visibility: hidden; }</style>
+<script>document.documentElement.classList.add("agent-roster-loading");</script>
 </head>
 <body><a class="skip-link" href="#main">Skip to content</a>
 <header class="site-head">
@@ -214,9 +216,9 @@ body{padding-bottom:72px}
   </div></div></section>
   <section class="band" id="roster"><div class="wrap">
       <div class="section-head"><div><span class="eyebrow">Agent roster</span><h2>Commercial <em>professionals.</em></h2></div>
-      <p>Our directors and agents work across commercial property types. Call or email any of them directly, or call 713.470.2100 and we will connect you with the right professional.</p></div>
-      <div class="agent-grid">
-<div class="agent-card"><div class="avatar"><img src="../img/agents/melanne-carpenter.jpg" alt="Melanne Carpenter" loading="lazy"></div><h3>Melanne Carpenter</h3><span class="role">Managing Director</span><p class="ac-contact"><a href="tel:8327205626">832.720.5626</a><a href="mailto:melanne@kwcommercial.com">melanne@kwcommercial.com</a></p></div>
+      <p>Our directors and agents work across commercial property types. Call or email any of them directly, or call <span data-office="phone">713.470.2100</span> and we will connect you with the right professional.</p></div>
+      <div class="agent-grid" data-agent-roster>
+<div class="agent-card"><div class="avatar"><img src="/img/agents/Professional%20headshot%20on%20a%20warm%20textured%20backdrop.png" alt="Melanne Carpenter" loading="lazy"></div><h3>Melanne Carpenter</h3><span class="role">Managing Director</span><p class="ac-contact"><a href="tel:8327205626">832.720.5626</a><a href="mailto:melanne@kwcommercial.com">melanne@kwcommercial.com</a></p></div>
 <div class="agent-card"><div class="avatar"><img src="../img/agents/sepi-akhavi.jpg" alt="Sepi Akhavi" loading="lazy"></div><h3>Sepi Akhavi</h3><span class="role">Director</span><p class="ac-contact"><a href="tel:8325457393">832.545.7393</a><a href="mailto:sepiakhavi@kw.com">sepiakhavi@kw.com</a></p></div>
 <div class="agent-card"><div class="avatar"><img src="../img/agents/tim-larson.jpg" alt="Tim Larson" loading="lazy"></div><h3>Tim Larson</h3><span class="role">Director</span><p class="ac-contact"><a href="tel:2815080800">281.508.0800</a><a href="mailto:tlarson@kw.com">tlarson@kw.com</a></p></div>
 <div class="agent-card"><div class="avatar"><img src="../img/agents/ash-noorani.jpg" alt="Ash Noorani" loading="lazy"></div><h3>Ash Noorani</h3><span class="role">Director</span><p class="ac-contact"><a href="tel:8324556486">832.455.6486</a><a href="mailto:Ash@cbanrealestate.com">Ash@cbanrealestate.com</a></p></div>
@@ -256,8 +258,8 @@ body{padding-bottom:72px}
     <section class="band"><div class="wrap">
     <div class="split">
       <div><span class="eyebrow">Find an agent</span><h2>The right advisor <em>for your property.</em></h2></div>
-      <div><p>Browse our commercial agents, with their direct phone numbers and email addresses, on our <a href="#roster">agent roster</a>, or email <a href="mailto:kwmcommercialtx@gmail.com?subject=Inquiry%20for%20KW%20Commercial%20Texas">kwmcommercialtx@gmail.com</a> or call 713.470.2100 and we will connect you with the professional who handles your property type and area.</p>
-      <p style="margin-top:16px">Our broker, <a href="../agents/michael-bossart.html">Michael Bossart</a>, sets the standards every agent works under. Office: 1220 Augusta Drive, Suite 300, Houston, TX 77057.</p>
+      <div><p>Browse our commercial agents, with their direct phone numbers and email addresses, on our <a href="#roster">agent roster</a>, or email <a data-office-link="email" href="mailto:kwmcommercialtx@gmail.com?subject=Inquiry%20for%20KW%20Commercial%20Texas"><span data-office="email">kwmcommercialtx@gmail.com</span></a> or call <span data-office="phone">713.470.2100</span> and we will connect you with the professional who handles your property type and area.</p>
+      <p style="margin-top:16px">Our broker, <a href="../agents/michael-bossart.html">Michael Bossart</a>, sets the standards every agent works under. Office: <span data-office="street">1220 Augusta Drive, Suite 300</span>, <span data-office="locality">Houston, TX 77057</span>.</p>
       <p style="margin-top:20px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-red" href="#roster">Meet our agents</a><a class="btn btn-outline" href="../properties.html">Properties</a><a class="btn btn-outline" href="../contact.html">Contact</a><a class="btn btn-outline" href="../careers/index.html">Careers</a></p></div>
     </div>
   </div></section>
@@ -278,7 +280,7 @@ body{padding-bottom:72px}
       <label>Area or address<input type="text" name="area" placeholder="e.g. Katy, Energy Corridor, 77057"></label>
       <label class="full">Anything else we should know?<textarea name="message"></textarea></label>
       <button class="btn btn-red" type="submit">Send</button>
-      <span class="lead-note full">We use this only to respond to your request. Prefer to talk? Call <a href="tel:+1-713-470-2100">713.470.2100</a>.</span>
+      <span class="lead-note full">We use this only to respond to your request. Prefer to talk? Call <a data-office-link="phone" href="tel:+1-713-470-2100"><span data-office="phone">713.470.2100</span></a>.</span>
       <p id="lead-msg" role="status"></p>
     </form>
   </div></section>
@@ -288,8 +290,8 @@ body{padding-bottom:72px}
       <div>
         <span class="eyebrow">Questions</span>
         <h2 style="margin-bottom:28px">Common <em>questions.</em></h2>
-        <details><summary>Where can I find a KW Commercial Texas agent?</summary><p>Our current agent roster, with phone numbers and email addresses, is on our Agents page at kwcommercialtexas.com/team. You can also call our office at 713.470.2100.</p></details>
-        <details><summary>Is KW Commercial Texas part of KW Memorial?</summary><p>Yes. KW Commercial Texas is the commercial division of KW Memorial, a Keller Williams market center at 1220 Augusta Drive, Suite 300, Houston, TX 77057.</p></details>
+        <details><summary>Where can I find a KW Commercial Texas agent?</summary><p>Our current agent roster, with phone numbers and email addresses, is on our Agents page at kwcommercialtexas.com/team. You can also call our office at <span data-office="phone">713.470.2100</span>.</p></details>
+        <details><summary>Is KW Commercial Texas part of KW Memorial?</summary><p>Yes. KW Commercial Texas is the commercial division of KW Memorial, a Keller Williams market center at <span data-office="street">1220 Augusta Drive, Suite 300</span>, <span data-office="locality">Houston, TX 77057</span>.</p></details>
       </div>
     </div>
   </section>
@@ -298,7 +300,7 @@ body{padding-bottom:72px}
       <div><h2>Let's talk about <em>your property goals.</em></h2><p>Tell us what you are buying, selling or leasing, and we will connect you with the right advisor.</p></div>
       <div class="actions">
         <a class="btn btn-white" href="#lead">Send us a message</a>
-        <a class="btn btn-light" href="tel:+1-713-470-2100">Call</a>
+        <a class="btn btn-light" data-office-link="phone" href="tel:+1-713-470-2100">Call</a>
       </div>
     </div>
   </section>
@@ -310,7 +312,7 @@ body{padding-bottom:72px}
   </div>
   <div class="wrap foot">
     <div>
-      <img class="foot-logo" src="../img/kwct-logo.png" alt="KW Commercial Texas"><p class="foot-tagline">Where International Power Meets Local Leadership</p><p><strong style="color:#fff">KW Commercial Texas · KW Memorial</strong><br>1220 Augusta Drive, Suite 300<br>Houston, TX 77057<br><a href="tel:+1-713-470-2100">713.470.2100</a> · Monday to Friday, 8:30 am to 5:30 pm<br><a href="mailto:kwmcommercialtx@gmail.com">kwmcommercialtx@gmail.com</a></p>
+      <img class="foot-logo" src="../img/kwct-logo.png" alt="KW Commercial Texas"><p class="foot-tagline">Where International Power Meets Local Leadership</p><p><strong style="color:#fff">KW Commercial Texas · KW Memorial</strong><br><span data-office="street">1220 Augusta Drive, Suite 300</span><br><span data-office="locality">Houston, TX 77057</span><br><a data-office-link="phone" href="tel:+1-713-470-2100"><span data-office="phone">713.470.2100</span></a> · <span data-office="hours">Monday to Friday, 8:30 am to 5:30 pm</span><br><a data-office-link="email" href="mailto:kwmcommercialtx@gmail.com"><span data-office="email">kwmcommercialtx@gmail.com</span></a></p>
       <p><a href="https://kwcommercial.com">kwcommercial.com</a> · <a href="https://kwmemorial.com/">kwmemorial.com</a> · Residential property management: <a href="https://memorialleasing.com/">Memorial Leasing &amp; Management</a></p>
 <!-- TEMP crosslink, remove after Dec 24, 2026, once the target is indexed in Search Console -->
 <p style="font-size:0.85rem"><a href="https://vra.global/commercial-real-estate-virtual-assistant">Commercial transaction and admin support by Virtual Realty Assistants</a></p>
@@ -323,7 +325,8 @@ body{padding-bottom:72px}
     </div>
   </div>
 </footer>
-<nav class="mbar" aria-label="Contact KW Commercial Texas"><a href="tel:+1-713-470-2100">Call</a><a class="mbar-primary" href="#lead">Message us</a></nav>
+<nav class="mbar" aria-label="Contact KW Commercial Texas"><a data-office-link="phone" href="tel:+1-713-470-2100">Call</a><a class="mbar-primary" href="#lead">Message us</a></nav>
 <script src="../assets/lead.js" defer></script>
+<script src="/assets/cms-content.js?v=2" defer onerror="document.documentElement.classList.remove('agent-roster-loading')"></script>
 </body>
 </html>
